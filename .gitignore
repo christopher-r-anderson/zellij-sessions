@@ -1,0 +1,12 @@
+evals/results/
+.claude/worktrees/
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Claude Code's per-user settings
+.claude/settings.local.json
